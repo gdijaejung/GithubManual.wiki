@@ -6,7 +6,7 @@ Welcome to the GithubManual wiki!
 - github.com 을 통해 외부에서도 쉽게 접근할 수 있다.
 - github에 있는 다른 많은 소스들을 쉽게 접근할 수 있다.
 - sourcetree 라는 괜찮은 git client 프로그램이 있다. 게다가 공짜!!
-- public/private 속성으로 프로젝트를 생성할 수 있어서, 보안을 유지할 수 있다.
+- public / private 속성으로 프로젝트를 생성할 수 있다.
 - 이슈 관리, 위키, 협력자 관리 등의 기능을 제공한다.
 - markdown 언어로 된 위키는 쉽게 편집할 수 있으면서, 깔끔한 문서를 제작할 수 있다.
 - gitlab으로 github와 비슷한 시스템을 구축할 수 있다.
