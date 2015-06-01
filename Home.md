@@ -24,6 +24,7 @@ Welcome to the GithubManual wiki!
 - clone
     - 서버에 올라가 있는 프로젝트를 동기화 한다.
 
-
+###GitHub for Windows
+- [[GitHub for Windows]]
 ###SourceTree
 ![](https://github.com/gdijaejung/GithubManual/blob/master/Pic/sourcetree.png)
