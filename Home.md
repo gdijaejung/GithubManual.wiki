@@ -25,3 +25,5 @@ Welcome to the GithubManual wiki!
     - 서버에 올라가 있는 프로젝트를 동기화 한다.
 
 
+###SourceTree
+![](https://github.com/gdijaejung/GithubManual/blob/master/Pic/sourcetree.png)
