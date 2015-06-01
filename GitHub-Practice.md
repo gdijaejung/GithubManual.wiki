@@ -9,4 +9,6 @@
 - 이슈 추가
     1. Issues -> **New issue** 버튼 클릭
     1. Issue Title, Comment 작성 후, **Submit new issues**버튼 추가.
-
+- 마일스톤 추가
+    1. Issues -> **New milestone** 버튼 클릭
+    1. Title, Description 작성 후, **Create milestone** 버튼 추가
