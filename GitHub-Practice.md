@@ -6,4 +6,7 @@
     1. 이렇게 되면, 해당 계정은 프로젝트에 소스를 업로드할 수 있다.
 
 ###GitHub 이슈 관리
+- 이슈 추가
+    1. Issues -> **New issue** 버튼 클릭
+    1. Issue Title, Comment 작성 후, **Submit new issues**버튼 추가.
 
