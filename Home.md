@@ -24,6 +24,9 @@ Welcome to the GithubManual wiki!
 - clone
     - 서버에 올라가 있는 프로젝트를 동기화 한다.
 
+###GitHub 활용하기
+- [[GitHub Practice]]
+
 ###GitHub for Windows
 - [[GitHub for Windows]]
 
