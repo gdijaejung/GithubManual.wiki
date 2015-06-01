@@ -9,6 +9,8 @@ Welcome to the GithubManual wiki!
 - public / private 속성으로 프로젝트를 생성할 수 있다.
 - 이슈 관리, 위키, 협력자 관리 등의 기능을 제공한다.
 - markdown 언어로 된 위키는 쉽게 편집할 수 있으면서, 깔끔한 문서를 제작할 수 있다.
+    - github 위키 검색 플러그인
+    - https://chrome.google.com/webstore/detail/github-wiki-search/gdifdhnjmjaidbajhapmbcbnoocoeooc
 - gitlab으로 github와 비슷한 시스템을 구축할 수 있다.
 
 
