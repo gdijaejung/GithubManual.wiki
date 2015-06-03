@@ -33,3 +33,4 @@ Welcome to the GithubManual wiki!
 ###SourceTree
 ![](https://github.com/gdijaejung/GithubManual/blob/master/Pic/sourcetree.png)
 
+[![IMAGE ALT TEXT HERE](http://img.youtube.com/vi/YOUTUBE_VIDEO_ID_HERE/0.jpg)](http://www.youtube.com/watch?v=YOUTUBE_VIDEO_ID_HERE)
